@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cleandatakit"
+version = "0.1.0"
+description = "Configurable tabular data cleaning toolkit"
+requires-python = ">=3.10"
+dependencies = ["pandas>=1.5", "openpyxl>=3.1"]
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=7"]
+[tool.setuptools.packages.find]
+include = ["cleandatakit*"]
