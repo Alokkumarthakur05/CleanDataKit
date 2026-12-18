@@ -35,3 +35,17 @@ python -m pytest
 ## Publish
 
 Create a GitHub repository and upload the contents of this folder. Review the code and license first. This is a starter project, not an established package; PyPI name availability has not been checked and no publication or user adoption is claimed.
+
+## Application Screenshots
+
+### 1. Data Upload and Original Dataset
+
+![Homepage](Screenshots/Homepage.png.webp)
+
+### 2. Data Cleaning and Validation
+
+![Cleaning Options](Screenshots/Cleaning-options.png.webp)
+
+### 3. Cleaning Report and Export
+
+![Cleaning Report](Screenshots/Cleaning-report.png.webp)
